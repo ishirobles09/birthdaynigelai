@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gelai's Birthday Invitation</title>
+    <style>
+        body {
+            background: #05080f;
+            background-image: radial-gradient(circle at center, #0a1526 0%, #000000 100%);
+            color: #ffffff;
+            font-family: 'Impact', sans-serif;
+            text-align: center;
+            padding: 40px 20px;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        .thrill-card {
+            max-width: 480px;
+            width: 100%;
+            background: rgba(5, 8, 15, 0.9);
+            border: 1px solid rgba(0, 150, 255, 0.3);
+            border-radius: 12px;
+            padding: 45px 30px;
+            box-sizing: border-box;
+            box-shadow: 0 0 40px rgba(0, 0, 0, 1);
+        }
+
+        /* --- Ininsert na Tech Panel Style --- */
+        .tech-panel { 
+            border-left: 3px solid #00d4ff; 
+            padding: 12px 15px; 
+            margin: 15px 0; 
+            background: rgba(0, 10, 20, 0.6); 
+            text-align: left;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        .tech-label { color: #00d4ff; font-weight: bold; margin-right: 10px; font-family: 'Courier New', monospace; }
+        .tech-sub { color: #aaa; font-size: 0.9rem; margin-top: 5px; font-family: sans-serif; font-style: italic; }
+        
+        .sec-1 { animation: slideUp 0.8s ease-out 2.5s forwards; }
+        .sec-2 { animation: slideUp 0.8s ease-out 3.3s forwards; }
+        .sec-3 { animation: slideUp 0.8s ease-out 4.1s forwards; }
+
+        @keyframes slideUp { to { opacity: 1; transform: translateY(0); } }
+        
+        /* Original Styles */
+        .thrill-intro { color: #00d4ff; text-transform: uppercase; letter-spacing: 5px; font-family: Arial; font-size: 1rem; }
+        .target-title { font-size: 3.2rem; color: #fff; margin: 20px 0; }
+        .target-highlight { color: #00d4ff; }
+        .curse-title { color: #00d4ff; margin-top: 30px; }
+        .curse-body { font-family: Arial; font-size: 0.9rem; color: #888; }
+    </style>
+</head>
+<body>
+
+    <div class="thrill-card">
+        <p class="thrill-intro">DO NOT IGNORE THIS MESSAGE</p>
+        <h1 class="target-title">
+            <span class="target-highlight">GELAI</span><br>
+              BIRTHDAY INUMAN 
+        </h1>
+
+        <div class="tech-panel sec-1">
+            <div><span class="tech-label">[DATE]</span> July 06, 2026</div>
+            <div class="tech-sub">> Pwede sumaglit </div>
+        </div>
+
+        <div class="tech-panel sec-2">
+            <div><span class="tech-label">[TIME]</span> 8:00 pm </div>
+            <div class="tech-sub">> kahit ilang oras lang pwede na </div>
+        </div>
+
+        <div class="tech-panel sec-3">
+            <div><span class="tech-label">[LOC]</span> Bahay nila kherb</div>
+            <div class="tech-sub">> 'Wag nang maghanap ng Waze, alam mo 'to.</div>
+        </div>
+
+        <h3 class="curse-title">⚠️ SYSTEM ULTIMATUM ⚠️</h3>
+        <p class="curse-body">Wag maging KJ. Punta kayo ha! 🍻</p>
+    </div>
+
+</body>
+</html>
